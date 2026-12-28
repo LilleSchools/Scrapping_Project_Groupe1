@@ -69,7 +69,7 @@ def lire_lieu(page):
             parties = texte_de(titre.find_next_sibling()).split("»")
             parties = [p.strip() for p in parties]
             region = parties[1] if len(parties) > 1 else ""
-            return parties[0], "" if region == "Upon Request" else region
+            return parties[0], "" if region.lower() == "upon request" else region
     return "", ""
 
 
