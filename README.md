@@ -6,7 +6,7 @@ Projet du cours de Séminaire professionnel, Master MIASHS, Université de Lille
 
 Récupérer des annonces de bateaux à vendre, nettoyer les données et construire un dashboard qui aide à comprendre les prix du marché.
 
-**Site étudié :** à compléter après validation par l'enseignante.
+**Site étudié :** [boat24.com](https://www.boat24.com/fr/), uniquement la marque Beneteau (choix validé par Mme Moussa).
 
 ## Équipe
 
